@@ -1,0 +1,6 @@
+{
+  "name": "Sharada Laparoscopy Hospital",
+  "description": "Sharada Laparoscopy Hospital: Delivering expert care in Laparoscopy, General, Gastro, Endoscopy & Laser. 24/7 Trauma Care in Narsipatnam. Opposite Bangarraju Theatre, Narsipatnam 531116.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

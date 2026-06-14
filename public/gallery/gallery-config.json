@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "id": "gallery-uploaded-1",
+      "filename": "photo1.jpeg",
+      "titleEn": "Sharada Hospital Main Gate",
+      "titleTe": "శారద హాస్పిటల్ ప్రధాన ద్వారం",
+      "category": "suites",
+      "descriptionEn": "Fully accessible clinical entrance optimized for smooth patient arrival.",
+      "descriptionTe": "రోగుల సౌకర్యార్థం మరియు అత్యవసర సేవల కోసం విశాలమైన ప్రధాన ద్వారం."
+    },
+    {
+      "id": "gallery-uploaded-2",
+      "filename": "photo2.jpeg",
+      "titleEn": "Advanced Medical Consult Ward",
+      "titleTe": "అధునాతన మెడికల్ సంప్రదింపు గది",
+      "category": "consultation",
+      "descriptionEn": "Outpatient diagnostics area with digital reporting and consultation desk.",
+      "descriptionTe": "డిజిటల్ రిపోర్టింగ్ మరియు సంప్రదింపుల కోసం ప్రత్యేక అవుట్‌పేషెంట్ గది."
+    }
+  ]
+}
